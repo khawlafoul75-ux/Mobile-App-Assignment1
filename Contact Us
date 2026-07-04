@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+</head>
+<body>
+    <!-- E. Heading and paragraph describing the purpose -->
+    <h1>Contact Us</h1>
+    <p>We'd love to hear from you! Whether you have a question about our services, need support, or just want to say hello, we're here to help. Reach out using the form below or through any of our contact methods.</p>
+
+    <!-- A. Form with name, email, message, and submit button -->
+    <h2>Send us a Message</h2>
+    <form action="/submit-contact" method="post">
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+        
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+        
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="5" cols="50" required></textarea><br><br>
+        
+        <input type="submit" value="Submit">
+    </form>
+
+    <!-- B. Image related to communication/support -->
+    <h2>Our Support Team</h2>
+
+<grok-card data-id="29e9c8" data-type="image_card"  data-arg-size="LARGE" ></grok-card>
+
+
+
+<grok-card data-id="76d00d" data-type="image_card"  data-arg-size="LARGE" ></grok-card>
+
+
+
+<grok-card data-id="6e32e6" data-type="image_card"  data-arg-size="LARGE" ></grok-card>
+
+
+    <!-- C. Unordered list of 3 ways to contact -->
+    <h2>Other Ways to Reach Us</h2>
+    <ul>
+        <li>Email: support@example.com</li>
+        <li>Phone: +1 (555) 123-4567</li>
+        <li>Live Chat: Available on our website (click the chat icon)</li>
+    </ul>
+
+    <!-- D. Link to another page or external website -->
+    <p><a href="index.html">Back to Home</a> | Visit our <a href="https://www.example.com" target="_blank">partner website</a></p>
+</body>
+</html>
